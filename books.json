@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "book_1",
+      "title": "Your Path to Success",
+      "subtitle": "Mastering Goal Setting",
+      "description": "Set goals that actually move you forward. This guide walks you through finding direction, breaking big ambitions into clear steps, and staying consistent when motivation fades.",
+      "cover": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/cover-1.png",
+      "pdf": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/1.pdf",
+      "tag": "Goal Setting",
+      "pages": 24,
+      "minutes": 18
+    },
+    {
+      "id": "book_2",
+      "title": "Uncover Your True North",
+      "subtitle": "Find your inner direction",
+      "description": "When life feels noisy, your true north brings you back to what matters. Reflective, grounding reading to help you trust your direction and make calmer decisions.",
+      "cover": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/cover-2.png",
+      "pdf": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/2.pdf",
+      "tag": "Direction",
+      "pages": 20,
+      "minutes": 15
+    },
+    {
+      "id": "book_3",
+      "title": "Understanding Your Life Purpose",
+      "subtitle": "Why you are here",
+      "description": "A thoughtful exploration of purpose — how your experiences, values, and daily choices connect into a story that actually means something.",
+      "cover": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/cover-3.png",
+      "pdf": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/3.pdf",
+      "tag": "Purpose",
+      "pages": 20,
+      "minutes": 16
+    },
+    {
+      "id": "book_4",
+      "title": "Discover the Power of Hobbies & Passions",
+      "subtitle": "Joy is a direction too",
+      "description": "Your hobbies are not a distraction — they are clues. Learn how passion builds energy, identity, and a life that feels like yours.",
+      "cover": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/cover-4.png",
+      "pdf": "https://raw.githubusercontent.com/mrishaqproduction-art/true-path-clarity-pdfs/main/4.pdf",
+      "tag": "Passion",
+      "pages": 20,
+      "minutes": 14
+    }
+  ]
+}
